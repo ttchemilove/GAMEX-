@@ -1,0 +1,71 @@
+
+const games = [
+  "Dream League Soccer",
+  "FC Mobile",
+  "eFootball",
+  "Free Fire",
+  "PUBG Mobile",
+  "Call of Duty Mobile",
+  "Autres jeux"
+];
+
+const services = [
+  "Top Up",
+  "Vente de joueurs",
+  "Amélioration de joueurs",
+  "Stades et équipements",
+  "Comptes gaming",
+  "Maillots et accessoires"
+];
+
+const tournaments = [
+  "GAMEX Champions DLS",
+  "GAMEX Champions FC Mobile",
+  "GAMEX Champions eFootball",
+  "GAMEX Champions Free Fire",
+  "GAMEX Champions PUBG Mobile"
+];
+
+document.addEventListener("DOMContentLoaded", () => {
+  console.log("GAMEX est prêt !");
+
+  const gamesSection = document.getElementById("games");
+  const servicesSection = document.getElementById("services");
+
+  if (gamesSection) {
+    gamesSection.innerHTML = `
+      <h2>Nos jeux</h2>
+      <div class="cards">
+        ${games.map(game => `
+          <div class="card">
+            <h3>${game}</h3>
+          </div>
+        `).join("")}
+      </div>
+    `;
+  }
+
+  if (servicesSection) {
+    servicesSection.innerHTML = `
+      <h2>Nos services</h2>
+      <div class="cards">
+        ${services.map(service => `
+          <div class="card">
+            <h3>${service}</h3>
+          </div>
+        `).join("")}
+      </div>
+
+      <h2>🏆 GAMEX Champions</h2>
+      <div class="cards">
+        ${tournaments.map(tournament => `
+          <div class="card">
+            <h3>${tournament}</h3>
+            <p>Compétition gaming</p>
+            <button disabled>Prochainement</button>
+          </div>
+        `).join("")}
+      </div>
+    `;
+  }
+});
