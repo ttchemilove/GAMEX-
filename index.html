@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAMEX - Gaming Marketplace</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #07111f;
+      color: white;
+    }
+    header {
+      padding: 20px;
+      background: #101e33;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { color: #36a3ff; margin: 0; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 12px;
+    }
+    .hero {
+      text-align: center;
+      padding: 65px 20px;
+      background: linear-gradient(135deg,#102c50,#07111f);
+    }
+    .hero h2 { font-size: 32px; }
+    .hero p { color: #b9c9dd; }
+    .btn {
+      display: inline-block;
+      padding: 13px 22px;
+      background: #168cff;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-top: 12px;
+    }
+    .games {
+      padding: 25px 15px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+      gap: 15px;
+    }
+    .card {
+      background: #14243a;
+      padding: 22px 12px;
+      border-radius: 12px;
+      text-align: center;
+      border: 1px solid #263e5d;
+    }
+    .card span { font-size: 30px; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #9aabc0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🎮 GAMEX</h1>
+  <nav>
+    <a href="#games">Jeux</a>
+    <a href="#services">Services</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Bienvenue sur GAMEX</h2>
+  <p>La plateforme pour les passionnés de jeux vidéo.</p>
+  <p>Achetez, vendez et développez votre univers gaming.</p>
+  <a href="#games" class="btn">Découvrir les jeux</a>
+</section>
+
+<section class="games" id="games">
+  <h2>Nos jeux</h2>
+  <div class="cards">
+    <div class="card"><span>⚽</span><h3>DLS</h3></div>
+    <div class="card"><span>🏆</span><h3>FC Mobile</h3></div>
+    <div class="card"><span>⚽</span><h3>eFootball</h3></div>
+    <div class="card"><span>🔥</span><h3>Free Fire</h3></div>
+    <div class="card"><span>🎯</span><h3>PUBG Mobile</h3></div>
+    <div class="card"><span>🔫</span><h3>COD Mobile</h3></div>
+  </div>
+</section>
+
+<section class="games" id="services">
+  <h2>Nos services</h2>
+  <div class="cards">
+    <div class="card"><h3>Top Up</h3><p>Recharge gaming</p></div>
+    <div class="card"><h3>Marketplace</h3><p>Achat et vente</p></div>
+    <div class="card"><h3>Tournaments</h3><p>Compétitions gaming</p></div>
+  </div>
+</section>
+
+<footer>
+  © 2026 GAMEX - Gaming Marketplace
+</footer>
+
+</body>
+</html>
